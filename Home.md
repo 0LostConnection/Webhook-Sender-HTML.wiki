@@ -1,0 +1,3 @@
+Welcome to Webhook Sender wiki. Here you'll find all available guides for the usage of the application. I strongly recommend that you follow the instructions in the guides if you are not familiar with coding.
+
+You can change the language by adding `-locale` string to any visited page. For example, instead of visiting [Home](https://github.com/0LostConnection/Webhook-Sender-HTML/wiki/), you can visit [Home-pt-BR](https://github.com/0LostConnection/Webhook-Sender-HTML/wiki/Home-pt-BR) that contains home page translated into Portuguese.
