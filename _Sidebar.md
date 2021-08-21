@@ -2,5 +2,5 @@
 | :---: | :---: |
 |en-US|pt-BR|
 ---
-## 👨🏻‍💻 Guides
+## 👨🏻‍💻 Guias
 * 📨 [Creating the message](https://github.com/0LostConnection/Webhook-Sender-HTML/wiki/Creating-the-message)
