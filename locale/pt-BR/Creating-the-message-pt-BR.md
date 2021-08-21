@@ -1,4 +1,4 @@
-# Creating the message
+# Criando a mensagem
 
 Em um nível conceitual, as APIs do Discord e Guilded funcionam de maneira semelhante. A partir disso, podemos usar vários sites para poder criar o código JSON da mensagem.
 
