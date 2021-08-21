@@ -1,0 +1,3 @@
+Bem-vindo ao wiki do Webhook Sender. Aqui você encontrará todos os guias disponíveis para o uso do aplicativo. Eu recomendo fortemente que você siga as instruções nos guias se você não estiver familiarizado com programação.
+
+Você pode alterar o idioma adicionando `-locale` a qualquer página visitada. Por exemplo, em vez de visitar a página [Home](https://github.com/0LostConnection/Webhook-Sender-HTML/wiki/), você pode visitar a [Home-en-US](https://github.com/0LostConnection/Webhook-Sender-HTML/wiki/) que contém a página inicial traduzida para o inglês.
